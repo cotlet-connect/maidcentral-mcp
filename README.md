@@ -104,6 +104,90 @@ python3 maidcentral_agent.py tools     # list Cotlet.dev tools
 python3 maidcentral_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in MaidCentral
+
+These are real jobs MaidCentral users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in MaidCentral account.
+
+### Invoices and revenue
+
+#### Can ChatGPT or Claude handle batch invoicing for multi-visit customers in MaidCentral?
+
+Yes. MaidCentral has a Batch invoicing screen under Customers. With Cotlet, ChatGPT or Claude lists the customers with completed jobs this month that are not invoiced yet and prepares one batch invoice per customer. Nothing is sent until you say yes.
+
+Ask your agent: "List customers with completed jobs this month that are not yet invoiced and prepare one batch invoice per customer. Send nothing yet."
+
+As an API endpoint: Yes. Save the not invoiced list as an endpoint in Cotlet and call it from n8n, Make or Zapier on the last day of the month to get one list per customer.
+
+#### Can ChatGPT or Claude make my MaidCentral revenue report match QuickBooks?
+
+Partly. The QuickBooks totals come from QuickBooks, signed in in the same Cloud Browser, or from numbers you paste. With Cotlet, your agent reads last month's income in MaidCentral's Revenue reports, compares it and lists the days and jobs that differ. Nothing changes.
+
+Ask your agent: "Compare MaidCentral income for last month with the totals I paste from QuickBooks and list the days and jobs that differ."
+
+As an API endpoint: Yes. Save the comparison as an endpoint in Cotlet, with the month as input, and call it from n8n, Make or a script when you close the books.
+
+### Payroll and hours
+
+#### Can ChatGPT or Claude check each cleaner's hours, incentive pay and missing clock events in MaidCentral every pay period?
+
+Yes. With Cotlet, ChatGPT or Claude reads the payroll pages in your signed-in MaidCentral account and lists each cleaner's hours, incentive pay and exceptions for the pay period. It flags jobs with no clock in or out. Nothing changes.
+
+Ask your agent: "List each cleaner's hours, incentive pay and exceptions for the last pay period and flag jobs missing a clock in or out."
+
+As an API endpoint: Yes. Save the payroll check as an endpoint in Cotlet and call it every week from n8n, Make or Zapier to get exceptions per cleaner before you run payroll.
+
+#### Can ChatGPT or Claude run payroll in MaidCentral?
+
+Partly. With Cotlet, your agent checks hours and exceptions in MaidCentral and prepares the numbers. Payroll steps that change data wait until you say yes, and Cotlet does not pay anyone. Paying cleaners stays with you.
+
+Ask your agent: "Prepare the payroll numbers for the last pay period in MaidCentral and list anything that needs a fix. Change nothing."
+
+### Quotes and sales
+
+#### Can ChatGPT or Claude follow up on MaidCentral quotes that did not become jobs?
+
+Yes. With Cotlet, ChatGPT or Claude reads the quotes and leads from the last 14 days in your signed-in MaidCentral account, finds the ones not booked, drafts a follow-up for each and shows the weekly close rate. Nothing is sent until you say yes.
+
+Ask your agent: "Which quotes and leads from the last 14 days were not booked? Draft a follow-up for each and show the weekly close rate."
+
+As an API endpoint: Yes. Save the unbooked list as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier to get it in your inbox.
+
+#### Can ChatGPT or Claude tell me which days I can still sell in MaidCentral?
+
+Yes. MaidCentral's Revenue Production Planning report shows booked hours against capacity. With Cotlet, your agent reads it for the next four weeks and tells you which days still have room and which are full. It only reads.
+
+Ask your agent: "Compare booked hours with the capacity of my teams for the next four weeks and tell me which days I can still sell and which are full."
+
+As an API endpoint: Yes. Save the capacity check as an endpoint in Cotlet and call it every week from n8n, Make or Zapier to post the open days in Slack.
+
+### Customers and scorecards
+
+#### Can ChatGPT or Claude find low scorecards in MaidCentral and draft a reply to each?
+
+Yes. MaidCentral's Scorecard Results report has export options. With Cotlet, ChatGPT or Claude reads last week's scorecards in your signed-in account, lists those below 4 with customer, cleaner and comment and drafts a reply to each. Nothing is sent until you say yes.
+
+Ask your agent: "List scorecards from the last week rated below 4 with the customer, cleaner and comment, and draft a reply to each."
+
+As an API endpoint: Yes. Save the low scorecard list as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier to alert the office manager.
+
+#### Can ChatGPT or Claude list the recurring customers I am losing in MaidCentral?
+
+Yes. MaidCentral has a Customer counts report. With Cotlet, ChatGPT or Claude reads it in your signed-in account and lists the recurring customers who cancelled or paused this month, with their frequency and last cleaner. It only reads.
+
+Ask your agent: "List recurring customers who cancelled or paused this month, with their frequency and last cleaner."
+
+As an API endpoint: Yes. Save the list as an endpoint in Cotlet and call it on the first of each month from n8n, Make or Zapier to get it by email.
+
+### Schedule and teams
+
+#### Can ChatGPT or Claude check that my teams are routed well to tomorrow's jobs in MaidCentral?
+
+Yes. MaidCentral has a Job schedule and a Schedule efficiency map. With Cotlet, ChatGPT or Claude reads tomorrow's schedule per team in your signed-in account, points out travel gaps and overlaps and suggests which jobs to swap. It changes nothing.
+
+Ask your agent: "Show tomorrow's job schedule per team with travel gaps and overlaps and suggest which jobs to swap. Change nothing."
+
+As an API endpoint: Yes. Save the schedule check as an endpoint in Cotlet and call it every evening from n8n, Make or Zapier to send the gaps to your dispatcher.
+
 ## Questions from MaidCentral users
 
 **Does MaidCentral have an API?**
